@@ -1,0 +1,5 @@
+node_modules/
+payout.db
+payout.db-wal
+payout.db-shm
+*.log
